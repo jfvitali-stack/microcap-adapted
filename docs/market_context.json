@@ -1,97 +1,97 @@
 {
-  "date": "2026-12-08",
-  "timestamp": "2026-12-09T04:51:49.789354+00:00",
+  "date": "2026-12-09",
+  "timestamp": "2026-12-10T08:52:58.216297+00:00",
   "megacaps": {
     "AAPL": {
-      "price": 354.05,
-      "daily_change": 1.31,
-      "volume": 38035600
+      "price": 352.27,
+      "daily_change": -0.5,
+      "volume": 31622700
     },
     "MSFT": {
-      "price": 476.88,
-      "daily_change": 3.99,
-      "volume": 27281700
+      "price": 457.89,
+      "daily_change": -3.98,
+      "volume": 26830000
     },
     "GOOGL": {
-      "price": 284.55,
-      "daily_change": -1.11,
-      "volume": 32667400
+      "price": 282.54,
+      "daily_change": -0.71,
+      "volume": 31213700
     },
     "AMZN": {
-      "price": 259.43,
-      "daily_change": 1.63,
-      "volume": 30928700
+      "price": 257.55,
+      "daily_change": -0.72,
+      "volume": 28674300
     },
     "NVDA": {
-      "price": 129.86,
-      "daily_change": -0.77,
-      "volume": 230735700
+      "price": 132.82,
+      "daily_change": 2.28,
+      "volume": 269721500
     },
     "TSLA": {
-      "price": 364.7,
-      "daily_change": -0.93,
-      "volume": 41035300
+      "price": 349.02,
+      "daily_change": -4.3,
+      "volume": 38649400
     },
     "META": {
-      "price": 660.62,
-      "daily_change": 1.54,
-      "volume": 16818800
+      "price": 651.17,
+      "daily_change": -1.43,
+      "volume": 12412500
     },
     "BRK-B": {
-      "price": NaN,
-      "daily_change": NaN,
-      "volume": 0
+      "price": 571.49,
+      "daily_change": -1.02,
+      "volume": 3582100
     }
   },
   "indices": {
     "SPY": {
-      "price": 724.36,
-      "daily_change": 0.45,
-      "volume": 33637600
+      "price": 724.75,
+      "daily_change": 0.05,
+      "volume": 46348000
     },
     "QQQ": {
-      "price": 649.73,
-      "daily_change": 0.86,
-      "volume": 32716500
+      "price": 653.69,
+      "daily_change": 0.61,
+      "volume": 44451600
     },
     "IWM": {
-      "price": 270.49,
-      "daily_change": -0.35,
-      "volume": 19939500
+      "price": 272.44,
+      "daily_change": 0.72,
+      "volume": 26438800
     },
     "VTI": {
-      "price": 357.76,
-      "daily_change": 0.47,
-      "volume": 3166400
+      "price": 357.97,
+      "daily_change": 0.06,
+      "volume": 4054300
     }
   },
   "sectors": {
     "XLK": {
-      "price": 159.55,
-      "daily_change": 1.48,
-      "volume": 8281100
+      "price": 160.87,
+      "daily_change": 0.83,
+      "volume": 12175000
     },
     "XLF": {
-      "price": 56.37,
-      "daily_change": 0.21,
-      "volume": 35466500
+      "price": 56.2,
+      "daily_change": -0.3,
+      "volume": 43332400
     },
     "XLE": {
-      "price": 62.66,
-      "daily_change": 0.27,
-      "volume": 19552300
+      "price": 62.82,
+      "daily_change": 0.26,
+      "volume": 23592400
     },
     "XLV": {
-      "price": 185.1,
-      "daily_change": -0.13,
-      "volume": 10122200
+      "price": 183.81,
+      "daily_change": -0.7,
+      "volume": 9972900
     },
     "XLI": {
-      "price": 166.77,
-      "daily_change": -0.08,
-      "volume": 6501600
+      "price": 168.58,
+      "daily_change": 1.09,
+      "volume": 10097500
     }
   },
-  "market_mood": "NEUTRAL",
-  "small_vs_large_cap": "LARGE_CAPS_OUTPERFORMING"
+  "market_mood": "BEARISH",
+  "small_vs_large_cap": "SMALL_CAPS_OUTPERFORMING"
 }

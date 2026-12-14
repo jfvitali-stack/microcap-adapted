@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "timestamp": "2026-12-13T08:42:38.577219+00:00",
+  "timestamp": "2026-12-14T09:00:03.311968+00:00",
   "megacaps": {
     "AAPL": {
       "price": 338.65,
@@ -50,9 +50,9 @@
       "volume": 61104900
     },
     "QQQ": {
-      "price": 640.57,
-      "daily_change": 1.26,
-      "volume": 54839500
+      "price": NaN,
+      "daily_change": NaN,
+      "volume": 0
     },
     "IWM": {
       "price": 263.25,

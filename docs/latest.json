@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "cash": "4.03",
-  "total_value": "1187.80",
+  "total_value": "1058.96",
   "prices": {
-    "GEVO": 1.72,
+    "GEVO": 1.73,
     "FEIM": 29.01,
     "ARQ": 7.39,
     "UPXI": 7.93,
     "SERV": 9.71,
-    "MYOMO": 1.18,
+    "MYOMO": 0.8119,
     "CABA": 1.62
   },
   "quantities": {
@@ -22,7 +22,7 @@
     "ARQ": "273.43",
     "UPXI": "63.44",
     "SERV": "252.46",
-    "MYOMO": "413.00",
+    "MYOMO": "284.16",
     "CABA": "181.44"
   },
   "actions": "No trades executed",
@@ -44,9 +44,9 @@
         "value_change": 0.0
       },
       "MYOMO": {
-        "price_change": 0.0,
-        "price_change_pct": 0.0,
-        "value_change": 0.0
+        "price_change": -0.3681,
+        "price_change_pct": -31.194915254237287,
+        "value_change": -128.835
       },
       "CABA": {
         "price_change": 0.0,
@@ -55,8 +55,8 @@
       }
     },
     "portfolio": {
-      "total_change": 0.0,
-      "total_change_pct": 0.0
+      "total_change": -128.83500000000004,
+      "total_change_pct": -10.846522983667288
     }
   },
   "claude_decisions_executed": false

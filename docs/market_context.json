@@ -1,9 +1,97 @@
 {
-  "date": "2026-12-23",
-  "timestamp": "2026-12-24T00:29:41.649036+00:00",
-  "megacaps": {},
-  "indices": {},
-  "sectors": {},
+  "date": "2026-12-24",
+  "timestamp": "2026-12-25T00:21:36.864200+00:00",
+  "megacaps": {
+    "AAPL": {
+      "price": 345.67,
+      "daily_change": 0.95,
+      "volume": 12929927
+    },
+    "MSFT": {
+      "price": 466.63,
+      "daily_change": 1.4,
+      "volume": 7264202
+    },
+    "GOOGL": {
+      "price": 292.91,
+      "daily_change": 1.21,
+      "volume": 13247148
+    },
+    "AMZN": {
+      "price": 274.21,
+      "daily_change": 0.35,
+      "volume": 13949829
+    },
+    "NVDA": {
+      "price": 141.83,
+      "daily_change": 0.72,
+      "volume": 116821516
+    },
+    "TSLA": {
+      "price": 393.52,
+      "daily_change": -0.13,
+      "volume": 13762933
+    },
+    "META": {
+      "price": 736.89,
+      "daily_change": 0.91,
+      "volume": 5385109
+    },
+    "BRK-B": {
+      "price": 587.84,
+      "daily_change": 0.41,
+      "volume": 1251978
+    }
+  },
+  "indices": {
+    "SPY": {
+      "price": 740.23,
+      "daily_change": 0.79,
+      "volume": 27997541
+    },
+    "QQQ": {
+      "price": NaN,
+      "daily_change": NaN,
+      "volume": 0
+    },
+    "IWM": {
+      "price": 268.07,
+      "daily_change": 0.49,
+      "volume": 8416226
+    },
+    "VTI": {
+      "price": 364.72,
+      "daily_change": 0.72,
+      "volume": 4003667
+    }
+  },
+  "sectors": {
+    "XLK": {
+      "price": 167.56,
+      "daily_change": 0.45,
+      "volume": 3610134
+    },
+    "XLF": {
+      "price": 56.1,
+      "daily_change": 1.04,
+      "volume": 12018740
+    },
+    "XLE": {
+      "price": 62.08,
+      "daily_change": 0.88,
+      "volume": 10345279
+    },
+    "XLV": {
+      "price": 181.48,
+      "daily_change": 0.96,
+      "volume": 3405934
+    },
+    "XLI": {
+      "price": 169.66,
+      "daily_change": 0.65,
+      "volume": 2826764
+    }
+  },
   "market_mood": "NEUTRAL",
   "small_vs_large_cap": "NEUTRAL"
 }

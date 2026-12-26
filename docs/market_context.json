@@ -1,95 +1,95 @@
 {
   "date": "2026-12-24",
-  "timestamp": "2026-12-25T00:21:36.864200+00:00",
+  "timestamp": "2026-12-26T00:13:52.003514+00:00",
   "megacaps": {
     "AAPL": {
       "price": 345.67,
       "daily_change": 0.95,
-      "volume": 12929927
+      "volume": 12929900
     },
     "MSFT": {
       "price": 466.63,
       "daily_change": 1.4,
-      "volume": 7264202
+      "volume": 7264200
     },
     "GOOGL": {
       "price": 292.91,
       "daily_change": 1.21,
-      "volume": 13247148
+      "volume": 13247100
     },
     "AMZN": {
       "price": 274.21,
       "daily_change": 0.35,
-      "volume": 13949829
+      "volume": 13949800
     },
     "NVDA": {
       "price": 141.83,
       "daily_change": 0.72,
-      "volume": 116821516
+      "volume": 116821500
     },
     "TSLA": {
       "price": 393.52,
       "daily_change": -0.13,
-      "volume": 13762933
+      "volume": 13762900
     },
     "META": {
       "price": 736.89,
       "daily_change": 0.91,
-      "volume": 5385109
+      "volume": 5385100
     },
     "BRK-B": {
       "price": 587.84,
       "daily_change": 0.41,
-      "volume": 1251978
+      "volume": 1252000
     }
   },
   "indices": {
     "SPY": {
       "price": 740.23,
       "daily_change": 0.79,
-      "volume": 27997541
+      "volume": 27997500
     },
     "QQQ": {
-      "price": NaN,
-      "daily_change": NaN,
-      "volume": 0
+      "price": 680.84,
+      "daily_change": 0.53,
+      "volume": 18437100
     },
     "IWM": {
       "price": 268.07,
       "daily_change": 0.49,
-      "volume": 8416226
+      "volume": 8416200
     },
     "VTI": {
       "price": 364.72,
       "daily_change": 0.72,
-      "volume": 4003667
+      "volume": 4003700
     }
   },
   "sectors": {
     "XLK": {
       "price": 167.56,
       "daily_change": 0.45,
-      "volume": 3610134
+      "volume": 3610100
     },
     "XLF": {
       "price": 56.1,
       "daily_change": 1.04,
-      "volume": 12018740
+      "volume": 12018700
     },
     "XLE": {
       "price": 62.08,
       "daily_change": 0.88,
-      "volume": 10345279
+      "volume": 10345300
     },
     "XLV": {
       "price": 181.48,
       "daily_change": 0.96,
-      "volume": 3405934
+      "volume": 3405900
     },
     "XLI": {
       "price": 169.66,
       "daily_change": 0.65,
-      "volume": 2826764
+      "volume": 2826800
     }
   },
   "market_mood": "NEUTRAL",

@@ -1,95 +1,95 @@
 {
-  "date": "2026-12-30",
-  "timestamp": "2026-12-31T01:07:44.250273+00:00",
+  "date": "2026-12-31",
+  "timestamp": "2027-01-01T01:26:49.759384+00:00",
   "megacaps": {
     "AAPL": {
       "price": NaN,
       "daily_change": NaN,
-      "volume": 27437720
+      "volume": 26226685
     },
     "MSFT": {
       "price": NaN,
       "daily_change": NaN,
-      "volume": 14652285
+      "volume": 14545148
     },
     "GOOGL": {
       "price": NaN,
       "daily_change": NaN,
-      "volume": 20935646
+      "volume": 20620335
     },
     "AMZN": {
       "price": NaN,
       "daily_change": NaN,
-      "volume": 24244334
+      "volume": 0
     },
     "NVDA": {
       "price": NaN,
       "daily_change": NaN,
-      "volume": 156153949
+      "volume": 139787428
     },
     "TSLA": {
       "price": NaN,
       "daily_change": NaN,
-      "volume": 19469277
+      "volume": 24078697
     },
     "META": {
       "price": NaN,
       "daily_change": NaN,
-      "volume": 10554135
+      "volume": 14042412
     },
     "BRK-B": {
       "price": NaN,
       "daily_change": NaN,
-      "volume": 2816047
+      "volume": 3524014
     }
   },
   "indices": {
     "SPY": {
       "price": NaN,
       "daily_change": NaN,
-      "volume": 49914194
+      "volume": 64953129
     },
     "QQQ": {
       "price": NaN,
       "daily_change": NaN,
-      "volume": 29609309
+      "volume": 33883396
     },
     "IWM": {
       "price": NaN,
       "daily_change": NaN,
-      "volume": 18324034
+      "volume": 27873802
     },
     "VTI": {
       "price": NaN,
       "daily_change": NaN,
-      "volume": 4230097
+      "volume": 5617549
     }
   },
   "sectors": {
     "XLK": {
       "price": NaN,
       "daily_change": NaN,
-      "volume": 9854384
+      "volume": 8026293
     },
     "XLF": {
       "price": NaN,
       "daily_change": NaN,
-      "volume": 18750389
+      "volume": 25987359
     },
     "XLE": {
       "price": NaN,
       "daily_change": NaN,
-      "volume": 16657884
+      "volume": 21544635
     },
     "XLV": {
       "price": NaN,
       "daily_change": NaN,
-      "volume": 7106408
+      "volume": 7423950
     },
     "XLI": {
       "price": NaN,
       "daily_change": NaN,
-      "volume": 4570637
+      "volume": 6476917
     }
   },
   "market_mood": "NEUTRAL",
